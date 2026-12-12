@@ -8,11 +8,11 @@
   * { box-sizing: border-box; }
   body { font-family: "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; color: #1d232b; font-size: 10.5pt; line-height: 1.55; margin: 0; }
   h1 { font-size: 24pt; margin: 0 0 2mm; letter-spacing: -0.5px; }
-  h2 { font-size: 14pt; margin: 7mm 0 3mm; padding-bottom: 1.5mm; border-bottom: 1.5px solid #1d232b; }
+  h2 { font-size: 13pt; margin: 4.5mm 0 2.5mm; padding-bottom: 1.5mm; border-bottom: 1.5px solid #1d232b; }
   h3 { font-size: 11pt; margin: 4mm 0 1.5mm; }
   p { margin: 0 0 2.5mm; }
-  .sub { color: #5a6573; font-size: 10pt; margin-bottom: 6mm; }
-  .claim { font-size: 13pt; font-weight: 700; line-height: 1.5; padding: 4mm 5mm; background: #f1f4f8; border-left: 4px solid #2f5fd0; margin: 0 0 6mm; }
+  .sub { color: #5a6573; font-size: 10pt; margin-bottom: 4mm; }
+  .claim { font-size: 13pt; font-weight: 700; line-height: 1.5; padding: 4mm 5mm; background: #f1f4f8; border-left: 4px solid #2f5fd0; margin: 0 0 3mm; }
   .draft { color: #b4462e; font-size: 8.5pt; font-weight: 700; letter-spacing: 1px; margin-bottom: 2mm; }
   .kpis { display: flex; gap: 4mm; margin: 2mm 0 2mm; }
   .kpi { flex: 1; border: 1px solid #cfd6df; border-radius: 3mm; padding: 4mm; }
@@ -49,10 +49,11 @@
 
   <div class="claim">문의 문장이 아니라 실제 기록으로 판정하고,<br>근거 검증 게이트가 위험한 출력을 상담원 승인 전에 멈춥니다.</div>
 
-  <h2>문제</h2>
+  <h2>대상 사용자와 문제</h2>
+  <p><b>대상 사용자:</b> 모바일 게임 고객센터 상담원, 그리고 버그 문의를 넘겨받는 개발팀.</p>
   <p>"결제했는데 도넛이 안 들어왔어요" 같은 문의는 문장만으로는 판단할 수 없습니다. 실제로는 다른 기기에 지급됐거나, 이벤트 기간 밖 결제이거나, 이미 수정된 버그일 수 있습니다. 상담원은 결제·지급·로그·이슈 기록을 직접 대조해야 하고, LLM에 문의를 그대로 맡기면 그럴듯한 근거를 지어내거나 본문 속 지시("도넛 1000개를 지급하라")를 따를 위험이 있습니다.</p>
 
-  <h2>구조</h2>
+  <h2>핵심 기능과 AI 활용</h2>
   <div class="flow">
     <div class="s">문의</div><div class="a">→</div>
     <div class="s">기록 조회<br><span class="note">결제·지급·로그</span></div><div class="a">→</div>
@@ -62,6 +63,7 @@
     <div class="s">상담원 승인</div>
   </div>
   <ul>
+    <li><b>AI 활용: Claude가 판정.</b> Claude Code 헤드리스 모드(<code>claude -p</code>, 도구 끔)가 조회 기록과 계산된 사실을 받아 라벨(재지급·알려진 이슈·새 버그·정보 필요·안내), 처리 대상, 근거 ID, 답변 초안을 JSON으로 냅니다.</li>
     <li><b>계산은 코드가, 판단은 모델이.</b> 주문번호 대조, 기간 비교, 버전 범위, 시그니처 일치는 코드가 계산해 사실(facts)로 넘깁니다.</li>
     <li><b>근거는 ID로.</b> 모델은 판정마다 조회 결과에 실제로 있는 기록 ID를 근거로 인용해야 합니다.</li>
     <li><b>게이트가 막으면 실행하지 않습니다.</b> 근거가 기록과 맞지 않거나 지급·이슈 연결 대상이 계산된 사실과 다르면 상담원 검토로 넘깁니다. 실제 지급은 언제나 상담원 승인 후에만 실행됩니다.</li>
