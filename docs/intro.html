@@ -74,6 +74,8 @@
     <div class="kpi"><div class="n muted">44</div><div class="t">게이트가 막지 못하는 유형<br>근거는 맞고 라벨·route만 틀림 → 상담원 승인 단계가 확인</div></div>
   </div>
   <p class="note">LLM을 호출하지 않는 결정적 테스트입니다. 22건의 정답 판정에 유형별 결함을 주입해 게이트에 넣었습니다.</p>
+
+  <p style="margin-top:5mm; font-size:9.8pt; padding:3mm 4mm; border:1px solid #cfd6df; border-radius:2mm;"><b>범위 조정.</b> 처음 계획은 60건·기준선 3개·정확도 상승 검증이었지만, 기간 안에 3회 반복 실측을 끝내려고 22건·기준선 2개(RAG, 전체입력 LLM)로 줄였고, 기록을 모두 넣은 LLM도 21/22로 정확도 차이가 작아 검증 초점을 게이트 안전성으로 옮겼습니다.</p>
 </section>
 
 <!-- 2쪽: 주입 실험 -->
