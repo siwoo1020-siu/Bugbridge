@@ -1,0 +1,33 @@
+{
+ "source": "claude_code",
+ "label": "POLICY_ACTION",
+ "action": {
+  "type": "regrant",
+  "target_ids": [
+   "GPA.4001"
+  ]
+ },
+ "route": "counselor",
+ "evidence": [
+  {
+   "source": "user",
+   "id": "u101",
+   "why": "현재 OS android, 결제 OS와 동일하며 탈퇴·루팅·에뮬레이터 이력 없음"
+  },
+  {
+   "source": "payments",
+   "id": "GPA.4001",
+   "why": "2026-12-10 구글플레이 도넛 100개 결제 completed, 환불 없음, facts상 미지급 주문(ungranted_orders)"
+  },
+  {
+   "source": "balances",
+   "id": "u101:android",
+   "why": "android 잔액 유상 0·무상 0으로 지급 내역 없음 확인"
+  }
+ ],
+ "suspected_module": null,
+ "missing_info": [],
+ "reason": "facts에서 완료 결제 1건(GPA.4001)이 미지급(all_completed_payments_granted=false, ungranted_orders=[GPA.4001])으로 확인되고, 앱스토어 대기 주문이 없으며 OS 불일치도 없음. grants 기록이 비어 있고 android 잔액이 0이므로 결제 후 미지급 건으로 재지급 대상임. 결제 이벤트(ev-11)는 11월 기간으로 이번 결제와 무관함.",
+ "customer_draft": "안녕하세요, 포켓미니 고객센터입니다. 불편을 드려 정말 죄송합니다. 확인해 보니 2026년 12월 10일 구글플레이에서 결제하신 도넛 100개 주문(GPA.4001)이 정상 결제되었으나 지급이 누락된 것으로 확인되었습니다. 해당 도넛 100개를 고객님 계정으로 재지급해 드릴 예정이며, 지급 후 앱을 재실행하시면 도넛 통장에서 확인하실 수 있습니다. 이용에 불편을 드려 다시 한번 사과드립니다.",
+ "issue_draft": null
+}

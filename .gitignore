@@ -1,0 +1,8 @@
+.env
+__pycache__/
+.pytest_cache/
+.claude/
+.DS_Store
+data/approvals.jsonl
+data/llm_raw/
+reports/*.json

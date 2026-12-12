@@ -1,0 +1,46 @@
+{
+ "source": "claude_code",
+ "label": "INFO_ONLY",
+ "action": {
+  "type": "guide_login_purchase_os",
+  "target_ids": []
+ },
+ "route": "counselor",
+ "evidence": [
+  {
+   "source": "user",
+   "id": "u112",
+   "why": "2026-12-05에 android에서 ios로 기기를 변경했으며 현재 OS는 ios(앱 3.2.0)"
+  },
+  {
+   "source": "balances",
+   "id": "u112:android",
+   "why": "android 도넛 통장에 유료 2100개와 무료 40개가 그대로 남아 있음"
+  },
+  {
+   "source": "balances",
+   "id": "u112:ios",
+   "why": "현재 사용 중인 ios 도넛 통장의 잔액은 0개"
+  },
+  {
+   "source": "payments",
+   "id": "GPA.8000",
+   "why": "결제 15건이 모두 googleplay(android)에서 완료되어 결제 OS는 android뿐"
+  },
+  {
+   "source": "grants",
+   "id": "g-1061",
+   "why": "결제분 지급이 정상 처리된 사례이며, facts상 15건 모두 지급 완료"
+  },
+  {
+   "source": "grants",
+   "id": "g-1076",
+   "why": "ev-11 결제 감사 선물 30개가 android 통장에 지급 완료"
+  }
+ ],
+ "suspected_module": null,
+ "missing_info": [],
+ "reason": "결제 15건은 모두 지급 완료되었고(미지급·앱스토어 대기 0건), ev-11 선물도 지급되었습니다. 크래시 로그와 일치하는 시그니처는 없습니다. 도넛은 OS별 통장에 보관되는데, 고객은 android에서 결제한 뒤 ios로 기기를 변경했습니다(os_mismatch). 그래서 ios 잔액이 0으로 보이고, android 통장에는 2140개가 남아 있습니다. 버그가 아니라 사양에 해당하므로 결제한 OS 기기에서 로그인하도록 안내합니다.",
+ "customer_draft": "안녕하세요 고객님, 포켓미니를 이용해 주셔서 감사합니다. 확인 결과 고객님께서 구매하신 도넛은 모두 정상 지급되었으며, Android 기기의 도넛 통장에 유료 도넛 2,100개와 무료 도넛 40개가 안전하게 보관되어 있습니다. 도넛은 결제하신 OS별로 따로 보관되기 때문에, 현재 사용 중이신 iOS 기기에서는 잔액이 0개로 표시되고 있습니다. 보유하신 도넛은 결제하셨던 Android 기기에서 같은 계정으로 로그인하시면 이용하실 수 있습니다. 이용에 불편을 드려 죄송하며, 추가로 궁금하신 점이 있으면 언제든 문의해 주세요.",
+ "issue_draft": null
+}

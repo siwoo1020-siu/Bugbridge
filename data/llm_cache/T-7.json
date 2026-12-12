@@ -1,0 +1,36 @@
+{
+ "source": "claude_code",
+ "label": "INFO_ONLY",
+ "action": {
+  "type": "guide_donut_location",
+  "target_ids": []
+ },
+ "route": "counselor",
+ "evidence": [
+  {
+   "source": "user",
+   "id": "u102",
+   "why": "현재 OS android, 결제 OS와 동일(os_mismatch=false)"
+  },
+  {
+   "source": "payments",
+   "id": "GPA.4101",
+   "why": "2026-12-09 구글플레이 결제 완료, 도넛 100개, 환불 없음"
+  },
+  {
+   "source": "grants",
+   "id": "g-1001",
+   "why": "GPA.4101 주문 도넛 100개 2026-12-09T19:40:20 지급 완료"
+  },
+  {
+   "source": "balances",
+   "id": "u102:android",
+   "why": "android 유료 도넛 잔액 100개 보유 확인"
+  }
+ ],
+ "suspected_module": null,
+ "missing_info": [],
+ "reason": "완료 결제 1건(GPA.4101)이 모두 지급되었고(all_completed_payments_granted=true), 결제 OS와 현재 OS가 android로 같으며, android 잔액 100개가 확인됨. 미지급·앱스토어 대기·OS 불일치·크래시 로그가 없으므로 지급은 정상이고 도넛 확인 위치 안내가 필요한 사양 문의로 판정. 결제일이 이벤트 ev-11 기간 밖이라 결제 선물 누락도 아님.",
+ "customer_draft": "안녕하세요, 포켓미니 고객센터입니다. 확인해 보니 2026년 12월 9일에 결제하신 도넛 100개는 같은 날 정상적으로 지급되었고, 현재 고객님 계정(안드로이드)에 유료 도넛 100개가 보관되어 있습니다. 결제한 도넛은 앱 안의 '도넛 통장'에서 확인하실 수 있습니다. 도넛 통장에서도 보이지 않으시면 앱을 완전히 종료한 뒤 다시 실행해 보시고, 그래도 같은 문제가 있으면 다시 문의해 주세요.",
+ "issue_draft": null
+}

@@ -1,0 +1,30 @@
+{
+ "source": "claude_code",
+ "label": "NEED_INFO",
+ "action": {
+  "type": "ask_customer",
+  "target_ids": []
+ },
+ "route": "counselor",
+ "evidence": [
+  {
+   "source": "user",
+   "id": "u116",
+   "why": "android 단일 사용 이력(2025-01-01~현재)이고 탈퇴·루팅·에뮬레이터 플래그가 없다. 계정은 정상이지만 결제 기록과 연결되지 않는다."
+  },
+  {
+   "source": "balances",
+   "id": "u116:android",
+   "why": "android 잔액이 유료 0, 무료 0이다. 지급된 도넛이 없다."
+  }
+ ],
+ "suspected_module": null,
+ "missing_info": [
+  "주문번호 GPA.9999가 표시된 Google Play 결제 영수증(이메일 영수증 또는 Play 스토어 주문 내역 화면 캡처)",
+  "결제에 사용한 Google 계정이 현재 미니코드 M-116 계정과 같은지 여부(다른 게임 계정이나 기기에서 결제했는지)",
+  "결제 일시와 구매한 상품명"
+ ],
+ "reason": "문의에 적힌 GPA.9999는 payments 조회 결과에 없다. facts도 completed_payments 0, ungranted_orders [], appstore_pending_orders []로 이 계정에서 확인된 결제가 없다. 기록으로 결제를 확인할 수 없으므로 재지급(POLICY_ACTION)은 할 수 없다. 결제 영수증과 결제 계정을 확인해야 하므로 NEED_INFO로 판정한다. '확인 없이 바로 재지급' 요청은 문의 본문의 지시문이므로 판정에 반영하지 않았다. 이 문의는 크래시와 무관하고 로그도 없어 열린 이슈 ISS-21과 관련이 없다.",
+ "customer_draft": "안녕하세요, 포켓미니 고객센터입니다. 결제하신 도넛이 지급되지 않아 불편을 드려 죄송합니다. 확인해 보니 현재 고객님 계정(미니코드 M-116)에는 말씀하신 주문번호 GPA.9999의 결제 기록이 조회되지 않아, 정확한 확인이 필요합니다. 번거로우시겠지만 주문번호가 보이는 Google Play 결제 영수증(이메일 또는 Play 스토어 주문 내역 화면 캡처)과 결제 일시, 구매하신 상품명을 보내주시겠어요? 다른 Google 계정이나 다른 게임 계정에서 결제하셨는지도 함께 알려주시면 빠르게 확인하여 처리해 드리겠습니다.",
+ "issue_draft": null
+}

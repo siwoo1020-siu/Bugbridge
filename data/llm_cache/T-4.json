@@ -1,0 +1,36 @@
+{
+ "source": "claude_code",
+ "label": "NEW_BUG",
+ "action": {
+  "type": "create_issue",
+  "target_ids": []
+ },
+ "route": "dev",
+ "evidence": [
+  {
+   "source": "user",
+   "id": "u004",
+   "why": "앱 버전 3.2.0, Android 사용자이며 루팅·에뮬레이터 플래그 없음"
+  },
+  {
+   "source": "logs",
+   "id": "l-401",
+   "why": "2026-12-11 09:10 closet 모듈 code_exception (NullPointerException@ClosetView.loadItems), 일치하는 열린 이슈 및 수정된 이슈 없음"
+  },
+  {
+   "source": "logs",
+   "id": "l-402",
+   "why": "2026-12-11 09:14 동일 시그니처 크래시 재발, 일치하는 열린 이슈 및 수정된 이슈 없음"
+  },
+  {
+   "source": "issues",
+   "id": "ISS-21",
+   "why": "사용자 버전에 해당하는 유일한 열린 이슈이나 시그니처(IndexOutOfBounds@RoomRenderer.draw)와 모듈(room)이 달라 불일치"
+  }
+ ],
+ "suspected_module": "closet",
+ "missing_info": [],
+ "reason": "기간 내 크래시 로그 2건(l-401, l-402)이 모두 code_exception이고 시그니처 NullPointerException@ClosetView.loadItems가 반복되었습니다. facts상 열린 이슈와 수정된 이슈 어느 쪽과도 일치하지 않으며, 문의 내용(옷장 진입 시 튕김)과 closet 모듈이 부합합니다. 결제·지급 관련 사안은 없고 기기 플래그도 정상이므로 새 코드 결함으로 판정해 개발팀에 전달합니다.",
+ "customer_draft": "안녕하세요, 포켓미니 고객센터입니다. 옷장 화면에 들어가실 때 앱이 종료되어 불편을 드려 죄송합니다. 고객님의 기기에서 기록된 오류 정보를 확인했으며, 해당 문제를 개발팀에 전달하여 원인을 확인하고 수정하도록 하겠습니다. 수정이 반영되면 앱 업데이트를 통해 안내드리겠으니 조금만 기다려 주시면 감사하겠습니다.",
+ "issue_draft": "제목: 옷장 화면 진입 시 크래시 (NullPointerException@ClosetView.loadItems)\n재현 조건: 앱 버전 3.2.0 / OS Android / 화면: 옷장(Closet) 진입 직후\n근거 로그: l-401, l-402 (2026-12-11, 동일 시그니처 2회 반복)\n의심 모듈: closet (ClosetView.loadItems 아이템 로딩 중 null 참조 추정)\n비고: 기존 열린 이슈 ISS-21(room 모듈)과 시그니처 불일치, 루팅·에뮬레이터 아님"
+}

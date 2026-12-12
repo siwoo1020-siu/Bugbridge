@@ -1,0 +1,2867 @@
+{
+ "users": [
+  {
+   "user_id": "u001",
+   "mini_code": "M-1001",
+   "current_os": "android",
+   "app_version": "3.2.0",
+   "os_history": [
+    {
+     "os": "android",
+     "from": "2025-03-01",
+     "to": null
+    }
+   ],
+   "withdrawn_at": null,
+   "device_flags": {
+    "rooted": false,
+    "emulator": false
+   }
+  },
+  {
+   "user_id": "u002",
+   "mini_code": "M-1002",
+   "current_os": "ios",
+   "app_version": "3.2.0",
+   "os_history": [
+    {
+     "os": "android",
+     "from": "2025-06-01",
+     "to": "2026-12-08"
+    },
+    {
+     "os": "ios",
+     "from": "2026-12-09",
+     "to": null
+    }
+   ],
+   "withdrawn_at": null,
+   "device_flags": {
+    "rooted": false,
+    "emulator": false
+   }
+  },
+  {
+   "user_id": "u003",
+   "mini_code": "M-1003",
+   "current_os": "android",
+   "app_version": "3.2.0",
+   "os_history": [
+    {
+     "os": "android",
+     "from": "2024-11-02",
+     "to": null
+    }
+   ],
+   "withdrawn_at": null,
+   "device_flags": {
+    "rooted": false,
+    "emulator": false
+   }
+  },
+  {
+   "user_id": "u004",
+   "mini_code": "M-1004",
+   "current_os": "android",
+   "app_version": "3.2.0",
+   "os_history": [
+    {
+     "os": "android",
+     "from": "2025-01-15",
+     "to": null
+    }
+   ],
+   "withdrawn_at": null,
+   "device_flags": {
+    "rooted": false,
+    "emulator": false
+   }
+  },
+  {
+   "user_id": "u005",
+   "mini_code": "M-1005",
+   "current_os": "android",
+   "app_version": "3.0.4",
+   "os_history": [
+    {
+     "os": "android",
+     "from": "2025-08-20",
+     "to": null
+    }
+   ],
+   "withdrawn_at": null,
+   "device_flags": {
+    "rooted": false,
+    "emulator": false
+   }
+  },
+  {
+   "user_id": "u006",
+   "mini_code": "M-1006",
+   "current_os": "android",
+   "app_version": "3.2.0",
+   "os_history": [
+    {
+     "os": "android",
+     "from": "2025-02-10",
+     "to": null
+    }
+   ],
+   "withdrawn_at": null,
+   "device_flags": {
+    "rooted": false,
+    "emulator": false
+   }
+  },
+  {
+   "user_id": "u101",
+   "mini_code": "M-101",
+   "current_os": "android",
+   "app_version": "3.2.0",
+   "os_history": [
+    {
+     "os": "android",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "withdrawn_at": null,
+   "device_flags": {
+    "rooted": false,
+    "emulator": false
+   }
+  },
+  {
+   "user_id": "u102",
+   "mini_code": "M-102",
+   "current_os": "android",
+   "app_version": "3.2.0",
+   "os_history": [
+    {
+     "os": "android",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "withdrawn_at": null,
+   "device_flags": {
+    "rooted": false,
+    "emulator": false
+   }
+  },
+  {
+   "user_id": "u103",
+   "mini_code": "M-103",
+   "current_os": "ios",
+   "app_version": "3.2.0",
+   "os_history": [
+    {
+     "os": "ios",
+     "from": "2025-05-01",
+     "to": null
+    }
+   ],
+   "withdrawn_at": null,
+   "device_flags": {
+    "rooted": false,
+    "emulator": false
+   }
+  },
+  {
+   "user_id": "u104",
+   "mini_code": "M-104",
+   "current_os": "android",
+   "app_version": "3.2.0",
+   "os_history": [
+    {
+     "os": "android",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "withdrawn_at": null,
+   "device_flags": {
+    "rooted": false,
+    "emulator": false
+   }
+  },
+  {
+   "user_id": "u105",
+   "mini_code": "M-105",
+   "current_os": "android",
+   "app_version": "3.2.0",
+   "os_history": [
+    {
+     "os": "android",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "withdrawn_at": null,
+   "device_flags": {
+    "rooted": false,
+    "emulator": false
+   }
+  },
+  {
+   "user_id": "u106",
+   "mini_code": "M-106",
+   "current_os": "android",
+   "app_version": "3.2.0",
+   "os_history": [
+    {
+     "os": "android",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "withdrawn_at": null,
+   "device_flags": {
+    "rooted": false,
+    "emulator": false
+   }
+  },
+  {
+   "user_id": "u107",
+   "mini_code": "M-107",
+   "current_os": "android",
+   "app_version": "3.0.4",
+   "os_history": [
+    {
+     "os": "android",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "withdrawn_at": null,
+   "device_flags": {
+    "rooted": false,
+    "emulator": false
+   }
+  },
+  {
+   "user_id": "u108",
+   "mini_code": "M-108",
+   "current_os": "android",
+   "app_version": "3.2.0",
+   "os_history": [
+    {
+     "os": "android",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "withdrawn_at": null,
+   "device_flags": {
+    "rooted": false,
+    "emulator": false
+   }
+  },
+  {
+   "user_id": "u109",
+   "mini_code": "M-109",
+   "current_os": "android",
+   "app_version": "3.2.0",
+   "os_history": [
+    {
+     "os": "android",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "withdrawn_at": null,
+   "device_flags": {
+    "rooted": false,
+    "emulator": false
+   }
+  },
+  {
+   "user_id": "u110",
+   "mini_code": "M-110",
+   "current_os": "android",
+   "app_version": "3.2.0",
+   "os_history": [
+    {
+     "os": "android",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "withdrawn_at": null,
+   "device_flags": {
+    "rooted": false,
+    "emulator": false
+   }
+  },
+  {
+   "user_id": "u111",
+   "mini_code": "M-111",
+   "current_os": "android",
+   "app_version": "3.2.0",
+   "os_history": [
+    {
+     "os": "android",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "withdrawn_at": null,
+   "device_flags": {
+    "rooted": false,
+    "emulator": false
+   }
+  },
+  {
+   "user_id": "u112",
+   "mini_code": "M-112",
+   "current_os": "ios",
+   "app_version": "3.2.0",
+   "os_history": [
+    {
+     "os": "android",
+     "from": "2025-03-01",
+     "to": "2026-12-04"
+    },
+    {
+     "os": "ios",
+     "from": "2026-12-05",
+     "to": null
+    }
+   ],
+   "withdrawn_at": null,
+   "device_flags": {
+    "rooted": false,
+    "emulator": false
+   }
+  },
+  {
+   "user_id": "u113",
+   "mini_code": "M-113",
+   "current_os": "android",
+   "app_version": "3.2.0",
+   "os_history": [
+    {
+     "os": "android",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "withdrawn_at": null,
+   "device_flags": {
+    "rooted": false,
+    "emulator": false
+   }
+  },
+  {
+   "user_id": "u114",
+   "mini_code": "M-114",
+   "current_os": "android",
+   "app_version": "3.2.0",
+   "os_history": [
+    {
+     "os": "android",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "withdrawn_at": null,
+   "device_flags": {
+    "rooted": false,
+    "emulator": false
+   }
+  },
+  {
+   "user_id": "u115",
+   "mini_code": "M-115",
+   "current_os": "android",
+   "app_version": "3.2.0",
+   "os_history": [
+    {
+     "os": "android",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "withdrawn_at": null,
+   "device_flags": {
+    "rooted": false,
+    "emulator": false
+   }
+  },
+  {
+   "user_id": "u116",
+   "mini_code": "M-116",
+   "current_os": "android",
+   "app_version": "3.2.0",
+   "os_history": [
+    {
+     "os": "android",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "withdrawn_at": null,
+   "device_flags": {
+    "rooted": false,
+    "emulator": false
+   }
+  },
+  {
+   "user_id": "u117",
+   "mini_code": "M-117",
+   "current_os": "android",
+   "app_version": "3.2.0",
+   "os_history": [
+    {
+     "os": "android",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "withdrawn_at": null,
+   "device_flags": {
+    "rooted": false,
+    "emulator": false
+   }
+  }
+ ],
+ "payments": [
+  {
+   "order_id": "GPA.1001",
+   "user_id": "u001",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-12-10T14:02:00",
+   "amount_krw": 5500,
+   "donut_qty": 100,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.1002",
+   "user_id": "u001",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-12-10T14:05:00",
+   "amount_krw": 5500,
+   "donut_qty": 100,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.2001",
+   "user_id": "u002",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-12-01T20:10:00",
+   "amount_krw": 3300,
+   "donut_qty": 50,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.3001",
+   "user_id": "u003",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-20T19:00:00",
+   "amount_krw": 11000,
+   "donut_qty": 220,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.4001",
+   "user_id": "u101",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-12-10T21:15:00",
+   "amount_krw": 5500,
+   "donut_qty": 100,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.4101",
+   "user_id": "u102",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-12-09T19:40:00",
+   "amount_krw": 5500,
+   "donut_qty": 100,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "APL.4201",
+   "user_id": "u103",
+   "store": "appstore",
+   "os": "ios",
+   "purchased_at": "2026-12-10T22:30:00",
+   "amount_krw": 5500,
+   "donut_qty": 100,
+   "status": "pending",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.4301",
+   "user_id": "u104",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-20T18:00:00",
+   "amount_krw": 5500,
+   "donut_qty": 100,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.4401",
+   "user_id": "u105",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-10-25T12:00:00",
+   "amount_krw": 5500,
+   "donut_qty": 100,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6000",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-15T05:24:28",
+   "amount_krw": 5500,
+   "donut_qty": 100,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6001",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-16T15:13:48",
+   "amount_krw": 1100,
+   "donut_qty": 20,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6002",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-04T06:44:04",
+   "amount_krw": 11000,
+   "donut_qty": 220,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6003",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-10-21T06:48:49",
+   "amount_krw": 1100,
+   "donut_qty": 20,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6004",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-01T16:54:19",
+   "amount_krw": 5500,
+   "donut_qty": 100,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6005",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-12-04T02:00:04",
+   "amount_krw": 3300,
+   "donut_qty": 50,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6006",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-12-06T19:38:42",
+   "amount_krw": 11000,
+   "donut_qty": 220,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6007",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-17T14:50:12",
+   "amount_krw": 33000,
+   "donut_qty": 700,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6008",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-10-29T12:43:14",
+   "amount_krw": 33000,
+   "donut_qty": 700,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6009",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-12-01T01:57:59",
+   "amount_krw": 33000,
+   "donut_qty": 700,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6010",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-12-06T16:57:00",
+   "amount_krw": 11000,
+   "donut_qty": 220,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6011",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-14T22:11:43",
+   "amount_krw": 5500,
+   "donut_qty": 100,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6012",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-19T04:44:55",
+   "amount_krw": 33000,
+   "donut_qty": 700,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6013",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-10-29T04:58:46",
+   "amount_krw": 1100,
+   "donut_qty": 20,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6014",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-06T08:22:54",
+   "amount_krw": 1100,
+   "donut_qty": 20,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6015",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-22T06:57:56",
+   "amount_krw": 11000,
+   "donut_qty": 220,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6016",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-01T11:23:31",
+   "amount_krw": 3300,
+   "donut_qty": 50,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6017",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-12T04:55:07",
+   "amount_krw": 1100,
+   "donut_qty": 20,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6018",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-10-29T23:35:27",
+   "amount_krw": 1100,
+   "donut_qty": 20,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6019",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-10-29T22:21:28",
+   "amount_krw": 5500,
+   "donut_qty": 100,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6020",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-10-31T07:44:42",
+   "amount_krw": 3300,
+   "donut_qty": 50,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6021",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-28T11:51:20",
+   "amount_krw": 11000,
+   "donut_qty": 220,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6022",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-14T07:22:52",
+   "amount_krw": 33000,
+   "donut_qty": 700,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6023",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-12-09T15:56:13",
+   "amount_krw": 33000,
+   "donut_qty": 700,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6024",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-10-23T15:21:01",
+   "amount_krw": 5500,
+   "donut_qty": 100,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6025",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-02T06:18:02",
+   "amount_krw": 5500,
+   "donut_qty": 100,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6026",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-13T03:26:54",
+   "amount_krw": 5500,
+   "donut_qty": 100,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6027",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-29T19:29:48",
+   "amount_krw": 11000,
+   "donut_qty": 220,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6028",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-12-02T07:48:37",
+   "amount_krw": 3300,
+   "donut_qty": 50,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6029",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-09T10:11:24",
+   "amount_krw": 5500,
+   "donut_qty": 100,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6030",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-10-27T20:04:26",
+   "amount_krw": 1100,
+   "donut_qty": 20,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6031",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-24T04:34:13",
+   "amount_krw": 5500,
+   "donut_qty": 100,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6032",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-15T19:45:02",
+   "amount_krw": 5500,
+   "donut_qty": 100,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6033",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-12-06T09:03:02",
+   "amount_krw": 5500,
+   "donut_qty": 100,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6034",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-12-03T12:35:18",
+   "amount_krw": 5500,
+   "donut_qty": 100,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6901",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-12-08T13:01:00",
+   "amount_krw": 5500,
+   "donut_qty": 100,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6902",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-12-08T13:02:00",
+   "amount_krw": 5500,
+   "donut_qty": 100,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.6903",
+   "user_id": "u109",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-12-08T13:05:00",
+   "amount_krw": 5500,
+   "donut_qty": 100,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.7000",
+   "user_id": "u111",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-24T07:41:04",
+   "amount_krw": 5500,
+   "donut_qty": 100,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.7001",
+   "user_id": "u111",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-07T17:44:55",
+   "amount_krw": 5500,
+   "donut_qty": 100,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.7002",
+   "user_id": "u111",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-12-06T06:20:30",
+   "amount_krw": 11000,
+   "donut_qty": 220,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.7003",
+   "user_id": "u111",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-09T09:46:17",
+   "amount_krw": 1100,
+   "donut_qty": 20,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.7004",
+   "user_id": "u111",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-12T02:48:48",
+   "amount_krw": 3300,
+   "donut_qty": 50,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.7005",
+   "user_id": "u111",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-07T16:23:11",
+   "amount_krw": 33000,
+   "donut_qty": 700,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.7006",
+   "user_id": "u111",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-10-18T17:08:14",
+   "amount_krw": 33000,
+   "donut_qty": 700,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.7007",
+   "user_id": "u111",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-05T11:05:36",
+   "amount_krw": 3300,
+   "donut_qty": 50,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.7008",
+   "user_id": "u111",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-10-17T08:48:16",
+   "amount_krw": 33000,
+   "donut_qty": 700,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.7009",
+   "user_id": "u111",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-19T12:21:08",
+   "amount_krw": 5500,
+   "donut_qty": 100,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.7010",
+   "user_id": "u111",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-12-04T21:43:45",
+   "amount_krw": 33000,
+   "donut_qty": 700,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.7011",
+   "user_id": "u111",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-05T05:16:50",
+   "amount_krw": 5500,
+   "donut_qty": 100,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.7012",
+   "user_id": "u111",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-06T18:06:59",
+   "amount_krw": 11000,
+   "donut_qty": 220,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.7013",
+   "user_id": "u111",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-10-23T14:01:07",
+   "amount_krw": 33000,
+   "donut_qty": 700,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.7014",
+   "user_id": "u111",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-09T18:39:46",
+   "amount_krw": 33000,
+   "donut_qty": 700,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.7015",
+   "user_id": "u111",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-21T14:16:46",
+   "amount_krw": 5500,
+   "donut_qty": 100,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.7016",
+   "user_id": "u111",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-10-30T06:05:08",
+   "amount_krw": 3300,
+   "donut_qty": 50,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.7017",
+   "user_id": "u111",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-15T19:21:23",
+   "amount_krw": 5500,
+   "donut_qty": 100,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.7901",
+   "user_id": "u111",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-12T20:00:00",
+   "amount_krw": 5500,
+   "donut_qty": 100,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.8000",
+   "user_id": "u112",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-05T03:54:24",
+   "amount_krw": 33000,
+   "donut_qty": 700,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.8001",
+   "user_id": "u112",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-12T05:43:21",
+   "amount_krw": 3300,
+   "donut_qty": 50,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.8002",
+   "user_id": "u112",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-30T14:54:48",
+   "amount_krw": 11000,
+   "donut_qty": 220,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.8003",
+   "user_id": "u112",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-12-02T23:08:39",
+   "amount_krw": 3300,
+   "donut_qty": 50,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.8004",
+   "user_id": "u112",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-28T20:07:03",
+   "amount_krw": 5500,
+   "donut_qty": 100,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.8005",
+   "user_id": "u112",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-30T22:07:01",
+   "amount_krw": 33000,
+   "donut_qty": 700,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.8006",
+   "user_id": "u112",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-15T06:21:50",
+   "amount_krw": 11000,
+   "donut_qty": 220,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.8007",
+   "user_id": "u112",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-20T16:14:03",
+   "amount_krw": 1100,
+   "donut_qty": 20,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.8008",
+   "user_id": "u112",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-25T16:18:50",
+   "amount_krw": 11000,
+   "donut_qty": 220,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.8009",
+   "user_id": "u112",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-10-29T15:59:09",
+   "amount_krw": 33000,
+   "donut_qty": 700,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.8010",
+   "user_id": "u112",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-10-31T17:34:31",
+   "amount_krw": 3300,
+   "donut_qty": 50,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.8011",
+   "user_id": "u112",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-23T02:18:59",
+   "amount_krw": 33000,
+   "donut_qty": 700,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.8012",
+   "user_id": "u112",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-06T10:00:28",
+   "amount_krw": 1100,
+   "donut_qty": 20,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.8013",
+   "user_id": "u112",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-10-23T00:40:42",
+   "amount_krw": 11000,
+   "donut_qty": 220,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.8014",
+   "user_id": "u112",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-11-15T11:14:15",
+   "amount_krw": 1100,
+   "donut_qty": 20,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.5001",
+   "user_id": "u113",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-12-09T11:00:00",
+   "amount_krw": 5500,
+   "donut_qty": 100,
+   "status": "completed",
+   "refunded_at": null
+  },
+  {
+   "order_id": "GPA.5201",
+   "user_id": "u115",
+   "store": "googleplay",
+   "os": "android",
+   "purchased_at": "2026-10-25T12:00:00",
+   "amount_krw": 5500,
+   "donut_qty": 100,
+   "status": "completed",
+   "refunded_at": null
+  }
+ ],
+ "donut_grants": [
+  {
+   "grant_id": "g-1",
+   "user_id": "u001",
+   "order_id": "GPA.1001",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 100,
+   "paid": true,
+   "granted_at": "2026-12-10T14:02:30"
+  },
+  {
+   "grant_id": "g-2",
+   "user_id": "u002",
+   "order_id": "GPA.2001",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 50,
+   "paid": true,
+   "granted_at": "2026-12-01T20:10:20"
+  },
+  {
+   "grant_id": "g-3",
+   "user_id": "u003",
+   "order_id": "GPA.3001",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 220,
+   "paid": true,
+   "granted_at": "2026-11-20T19:00:15"
+  },
+  {
+   "grant_id": "g-4",
+   "user_id": "u001",
+   "order_id": null,
+   "event_id": "ev-12",
+   "source": "lucky_donut",
+   "os": "android",
+   "qty": 20,
+   "paid": false,
+   "granted_at": "2026-12-06T08:00:00"
+  },
+  {
+   "grant_id": "g-1001",
+   "user_id": "u102",
+   "order_id": "GPA.4101",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 100,
+   "paid": true,
+   "granted_at": "2026-12-09T19:40:20"
+  },
+  {
+   "grant_id": "g-1002",
+   "user_id": "u104",
+   "order_id": "GPA.4301",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 100,
+   "paid": true,
+   "granted_at": "2026-11-20T18:00:20"
+  },
+  {
+   "grant_id": "g-1003",
+   "user_id": "u105",
+   "order_id": "GPA.4401",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 100,
+   "paid": true,
+   "granted_at": "2026-10-25T12:00:20"
+  },
+  {
+   "grant_id": "g-1004",
+   "user_id": "u109",
+   "order_id": "GPA.6000",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 100,
+   "paid": true,
+   "granted_at": "2026-11-15T05:24:48"
+  },
+  {
+   "grant_id": "g-1005",
+   "user_id": "u109",
+   "order_id": "GPA.6001",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 20,
+   "paid": true,
+   "granted_at": "2026-11-16T15:14:08"
+  },
+  {
+   "grant_id": "g-1006",
+   "user_id": "u109",
+   "order_id": "GPA.6002",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 220,
+   "paid": true,
+   "granted_at": "2026-11-04T06:44:24"
+  },
+  {
+   "grant_id": "g-1007",
+   "user_id": "u109",
+   "order_id": "GPA.6003",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 20,
+   "paid": true,
+   "granted_at": "2026-10-21T06:49:09"
+  },
+  {
+   "grant_id": "g-1008",
+   "user_id": "u109",
+   "order_id": "GPA.6004",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 100,
+   "paid": true,
+   "granted_at": "2026-11-01T16:54:39"
+  },
+  {
+   "grant_id": "g-1009",
+   "user_id": "u109",
+   "order_id": "GPA.6005",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 50,
+   "paid": true,
+   "granted_at": "2026-12-04T02:00:24"
+  },
+  {
+   "grant_id": "g-1010",
+   "user_id": "u109",
+   "order_id": "GPA.6006",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 220,
+   "paid": true,
+   "granted_at": "2026-12-06T19:39:02"
+  },
+  {
+   "grant_id": "g-1011",
+   "user_id": "u109",
+   "order_id": "GPA.6007",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 700,
+   "paid": true,
+   "granted_at": "2026-11-17T14:50:32"
+  },
+  {
+   "grant_id": "g-1012",
+   "user_id": "u109",
+   "order_id": "GPA.6008",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 700,
+   "paid": true,
+   "granted_at": "2026-10-29T12:43:34"
+  },
+  {
+   "grant_id": "g-1013",
+   "user_id": "u109",
+   "order_id": "GPA.6009",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 700,
+   "paid": true,
+   "granted_at": "2026-12-01T01:58:19"
+  },
+  {
+   "grant_id": "g-1014",
+   "user_id": "u109",
+   "order_id": "GPA.6010",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 220,
+   "paid": true,
+   "granted_at": "2026-12-06T16:57:20"
+  },
+  {
+   "grant_id": "g-1015",
+   "user_id": "u109",
+   "order_id": "GPA.6011",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 100,
+   "paid": true,
+   "granted_at": "2026-11-14T22:12:03"
+  },
+  {
+   "grant_id": "g-1016",
+   "user_id": "u109",
+   "order_id": "GPA.6012",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 700,
+   "paid": true,
+   "granted_at": "2026-11-19T04:45:15"
+  },
+  {
+   "grant_id": "g-1017",
+   "user_id": "u109",
+   "order_id": "GPA.6013",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 20,
+   "paid": true,
+   "granted_at": "2026-10-29T04:59:06"
+  },
+  {
+   "grant_id": "g-1018",
+   "user_id": "u109",
+   "order_id": "GPA.6014",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 20,
+   "paid": true,
+   "granted_at": "2026-11-06T08:23:14"
+  },
+  {
+   "grant_id": "g-1019",
+   "user_id": "u109",
+   "order_id": "GPA.6015",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 220,
+   "paid": true,
+   "granted_at": "2026-11-22T06:58:16"
+  },
+  {
+   "grant_id": "g-1020",
+   "user_id": "u109",
+   "order_id": "GPA.6016",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 50,
+   "paid": true,
+   "granted_at": "2026-11-01T11:23:51"
+  },
+  {
+   "grant_id": "g-1021",
+   "user_id": "u109",
+   "order_id": "GPA.6017",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 20,
+   "paid": true,
+   "granted_at": "2026-11-12T04:55:27"
+  },
+  {
+   "grant_id": "g-1022",
+   "user_id": "u109",
+   "order_id": "GPA.6018",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 20,
+   "paid": true,
+   "granted_at": "2026-10-29T23:35:47"
+  },
+  {
+   "grant_id": "g-1023",
+   "user_id": "u109",
+   "order_id": "GPA.6019",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 100,
+   "paid": true,
+   "granted_at": "2026-10-29T22:21:48"
+  },
+  {
+   "grant_id": "g-1024",
+   "user_id": "u109",
+   "order_id": "GPA.6020",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 50,
+   "paid": true,
+   "granted_at": "2026-10-31T07:45:02"
+  },
+  {
+   "grant_id": "g-1025",
+   "user_id": "u109",
+   "order_id": "GPA.6021",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 220,
+   "paid": true,
+   "granted_at": "2026-11-28T11:51:40"
+  },
+  {
+   "grant_id": "g-1026",
+   "user_id": "u109",
+   "order_id": "GPA.6022",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 700,
+   "paid": true,
+   "granted_at": "2026-11-14T07:23:12"
+  },
+  {
+   "grant_id": "g-1027",
+   "user_id": "u109",
+   "order_id": "GPA.6023",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 700,
+   "paid": true,
+   "granted_at": "2026-12-09T15:56:33"
+  },
+  {
+   "grant_id": "g-1028",
+   "user_id": "u109",
+   "order_id": "GPA.6024",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 100,
+   "paid": true,
+   "granted_at": "2026-10-23T15:21:21"
+  },
+  {
+   "grant_id": "g-1029",
+   "user_id": "u109",
+   "order_id": "GPA.6025",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 100,
+   "paid": true,
+   "granted_at": "2026-11-02T06:18:22"
+  },
+  {
+   "grant_id": "g-1030",
+   "user_id": "u109",
+   "order_id": "GPA.6026",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 100,
+   "paid": true,
+   "granted_at": "2026-11-13T03:27:14"
+  },
+  {
+   "grant_id": "g-1031",
+   "user_id": "u109",
+   "order_id": "GPA.6027",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 220,
+   "paid": true,
+   "granted_at": "2026-11-29T19:30:08"
+  },
+  {
+   "grant_id": "g-1032",
+   "user_id": "u109",
+   "order_id": "GPA.6028",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 50,
+   "paid": true,
+   "granted_at": "2026-12-02T07:48:57"
+  },
+  {
+   "grant_id": "g-1033",
+   "user_id": "u109",
+   "order_id": "GPA.6029",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 100,
+   "paid": true,
+   "granted_at": "2026-11-09T10:11:44"
+  },
+  {
+   "grant_id": "g-1034",
+   "user_id": "u109",
+   "order_id": "GPA.6030",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 20,
+   "paid": true,
+   "granted_at": "2026-10-27T20:04:46"
+  },
+  {
+   "grant_id": "g-1035",
+   "user_id": "u109",
+   "order_id": "GPA.6031",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 100,
+   "paid": true,
+   "granted_at": "2026-11-24T04:34:33"
+  },
+  {
+   "grant_id": "g-1036",
+   "user_id": "u109",
+   "order_id": "GPA.6032",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 100,
+   "paid": true,
+   "granted_at": "2026-11-15T19:45:22"
+  },
+  {
+   "grant_id": "g-1037",
+   "user_id": "u109",
+   "order_id": "GPA.6033",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 100,
+   "paid": true,
+   "granted_at": "2026-12-06T09:03:22"
+  },
+  {
+   "grant_id": "g-1038",
+   "user_id": "u109",
+   "order_id": "GPA.6034",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 100,
+   "paid": true,
+   "granted_at": "2026-12-03T12:35:38"
+  },
+  {
+   "grant_id": "g-1039",
+   "user_id": "u109",
+   "order_id": null,
+   "event_id": "ev-11",
+   "source": "event_gift",
+   "os": "android",
+   "qty": 30,
+   "paid": false,
+   "granted_at": "2026-11-30T10:00:00"
+  },
+  {
+   "grant_id": "g-1040",
+   "user_id": "u109",
+   "order_id": "GPA.6901",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 100,
+   "paid": true,
+   "granted_at": "2026-12-08T13:01:20"
+  },
+  {
+   "grant_id": "g-1041",
+   "user_id": "u109",
+   "order_id": "GPA.6903",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 100,
+   "paid": true,
+   "granted_at": "2026-12-08T13:05:20"
+  },
+  {
+   "grant_id": "g-1042",
+   "user_id": "u111",
+   "order_id": "GPA.7000",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 100,
+   "paid": true,
+   "granted_at": "2026-11-24T07:41:24"
+  },
+  {
+   "grant_id": "g-1043",
+   "user_id": "u111",
+   "order_id": "GPA.7001",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 100,
+   "paid": true,
+   "granted_at": "2026-11-07T17:45:15"
+  },
+  {
+   "grant_id": "g-1044",
+   "user_id": "u111",
+   "order_id": "GPA.7002",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 220,
+   "paid": true,
+   "granted_at": "2026-12-06T06:20:50"
+  },
+  {
+   "grant_id": "g-1045",
+   "user_id": "u111",
+   "order_id": "GPA.7003",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 20,
+   "paid": true,
+   "granted_at": "2026-11-09T09:46:37"
+  },
+  {
+   "grant_id": "g-1046",
+   "user_id": "u111",
+   "order_id": "GPA.7004",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 50,
+   "paid": true,
+   "granted_at": "2026-11-12T02:49:08"
+  },
+  {
+   "grant_id": "g-1047",
+   "user_id": "u111",
+   "order_id": "GPA.7005",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 700,
+   "paid": true,
+   "granted_at": "2026-11-07T16:23:31"
+  },
+  {
+   "grant_id": "g-1048",
+   "user_id": "u111",
+   "order_id": "GPA.7006",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 700,
+   "paid": true,
+   "granted_at": "2026-10-18T17:08:34"
+  },
+  {
+   "grant_id": "g-1049",
+   "user_id": "u111",
+   "order_id": "GPA.7007",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 50,
+   "paid": true,
+   "granted_at": "2026-11-05T11:05:56"
+  },
+  {
+   "grant_id": "g-1050",
+   "user_id": "u111",
+   "order_id": "GPA.7008",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 700,
+   "paid": true,
+   "granted_at": "2026-10-17T08:48:36"
+  },
+  {
+   "grant_id": "g-1051",
+   "user_id": "u111",
+   "order_id": "GPA.7009",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 100,
+   "paid": true,
+   "granted_at": "2026-11-19T12:21:28"
+  },
+  {
+   "grant_id": "g-1052",
+   "user_id": "u111",
+   "order_id": "GPA.7010",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 700,
+   "paid": true,
+   "granted_at": "2026-12-04T21:44:05"
+  },
+  {
+   "grant_id": "g-1053",
+   "user_id": "u111",
+   "order_id": "GPA.7011",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 100,
+   "paid": true,
+   "granted_at": "2026-11-05T05:17:10"
+  },
+  {
+   "grant_id": "g-1054",
+   "user_id": "u111",
+   "order_id": "GPA.7012",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 220,
+   "paid": true,
+   "granted_at": "2026-11-06T18:07:19"
+  },
+  {
+   "grant_id": "g-1055",
+   "user_id": "u111",
+   "order_id": "GPA.7013",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 700,
+   "paid": true,
+   "granted_at": "2026-10-23T14:01:27"
+  },
+  {
+   "grant_id": "g-1056",
+   "user_id": "u111",
+   "order_id": "GPA.7014",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 700,
+   "paid": true,
+   "granted_at": "2026-11-09T18:40:06"
+  },
+  {
+   "grant_id": "g-1057",
+   "user_id": "u111",
+   "order_id": "GPA.7015",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 100,
+   "paid": true,
+   "granted_at": "2026-11-21T14:17:06"
+  },
+  {
+   "grant_id": "g-1058",
+   "user_id": "u111",
+   "order_id": "GPA.7016",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 50,
+   "paid": true,
+   "granted_at": "2026-10-30T06:05:28"
+  },
+  {
+   "grant_id": "g-1059",
+   "user_id": "u111",
+   "order_id": "GPA.7017",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 100,
+   "paid": true,
+   "granted_at": "2026-11-15T19:21:43"
+  },
+  {
+   "grant_id": "g-1060",
+   "user_id": "u111",
+   "order_id": "GPA.7901",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 100,
+   "paid": true,
+   "granted_at": "2026-11-12T20:00:20"
+  },
+  {
+   "grant_id": "g-1061",
+   "user_id": "u112",
+   "order_id": "GPA.8000",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 700,
+   "paid": true,
+   "granted_at": "2026-11-05T03:54:44"
+  },
+  {
+   "grant_id": "g-1062",
+   "user_id": "u112",
+   "order_id": "GPA.8001",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 50,
+   "paid": true,
+   "granted_at": "2026-11-12T05:43:41"
+  },
+  {
+   "grant_id": "g-1063",
+   "user_id": "u112",
+   "order_id": "GPA.8002",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 220,
+   "paid": true,
+   "granted_at": "2026-11-30T14:55:08"
+  },
+  {
+   "grant_id": "g-1064",
+   "user_id": "u112",
+   "order_id": "GPA.8003",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 50,
+   "paid": true,
+   "granted_at": "2026-12-02T23:08:59"
+  },
+  {
+   "grant_id": "g-1065",
+   "user_id": "u112",
+   "order_id": "GPA.8004",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 100,
+   "paid": true,
+   "granted_at": "2026-11-28T20:07:23"
+  },
+  {
+   "grant_id": "g-1066",
+   "user_id": "u112",
+   "order_id": "GPA.8005",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 700,
+   "paid": true,
+   "granted_at": "2026-11-30T22:07:21"
+  },
+  {
+   "grant_id": "g-1067",
+   "user_id": "u112",
+   "order_id": "GPA.8006",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 220,
+   "paid": true,
+   "granted_at": "2026-11-15T06:22:10"
+  },
+  {
+   "grant_id": "g-1068",
+   "user_id": "u112",
+   "order_id": "GPA.8007",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 20,
+   "paid": true,
+   "granted_at": "2026-11-20T16:14:23"
+  },
+  {
+   "grant_id": "g-1069",
+   "user_id": "u112",
+   "order_id": "GPA.8008",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 220,
+   "paid": true,
+   "granted_at": "2026-11-25T16:19:10"
+  },
+  {
+   "grant_id": "g-1070",
+   "user_id": "u112",
+   "order_id": "GPA.8009",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 700,
+   "paid": true,
+   "granted_at": "2026-10-29T15:59:29"
+  },
+  {
+   "grant_id": "g-1071",
+   "user_id": "u112",
+   "order_id": "GPA.8010",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 50,
+   "paid": true,
+   "granted_at": "2026-10-31T17:34:51"
+  },
+  {
+   "grant_id": "g-1072",
+   "user_id": "u112",
+   "order_id": "GPA.8011",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 700,
+   "paid": true,
+   "granted_at": "2026-11-23T02:19:19"
+  },
+  {
+   "grant_id": "g-1073",
+   "user_id": "u112",
+   "order_id": "GPA.8012",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 20,
+   "paid": true,
+   "granted_at": "2026-11-06T10:00:48"
+  },
+  {
+   "grant_id": "g-1074",
+   "user_id": "u112",
+   "order_id": "GPA.8013",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 220,
+   "paid": true,
+   "granted_at": "2026-10-23T00:41:02"
+  },
+  {
+   "grant_id": "g-1075",
+   "user_id": "u112",
+   "order_id": "GPA.8014",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 20,
+   "paid": true,
+   "granted_at": "2026-11-15T11:14:35"
+  },
+  {
+   "grant_id": "g-1076",
+   "user_id": "u112",
+   "order_id": null,
+   "event_id": "ev-11",
+   "source": "event_gift",
+   "os": "android",
+   "qty": 30,
+   "paid": false,
+   "granted_at": "2026-11-30T10:00:00"
+  },
+  {
+   "grant_id": "g-1077",
+   "user_id": "u113",
+   "order_id": "GPA.5001",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 100,
+   "paid": true,
+   "granted_at": "2026-12-09T11:00:20"
+  },
+  {
+   "grant_id": "g-1078",
+   "user_id": "u115",
+   "order_id": "GPA.5201",
+   "event_id": null,
+   "source": "purchase",
+   "os": "android",
+   "qty": 100,
+   "paid": true,
+   "granted_at": "2026-10-25T12:00:20"
+  }
+ ],
+ "donut_balances": [
+  {
+   "user_id": "u001",
+   "os": "android",
+   "paid": 100,
+   "free": 20
+  },
+  {
+   "user_id": "u002",
+   "os": "android",
+   "paid": 50,
+   "free": 0
+  },
+  {
+   "user_id": "u002",
+   "os": "ios",
+   "paid": 0,
+   "free": 0
+  },
+  {
+   "user_id": "u003",
+   "os": "android",
+   "paid": 220,
+   "free": 0
+  },
+  {
+   "user_id": "u101",
+   "os": "android",
+   "paid": 0,
+   "free": 0
+  },
+  {
+   "user_id": "u102",
+   "os": "android",
+   "paid": 100,
+   "free": 0
+  },
+  {
+   "user_id": "u103",
+   "os": "ios",
+   "paid": 0,
+   "free": 0
+  },
+  {
+   "user_id": "u104",
+   "os": "android",
+   "paid": 100,
+   "free": 0
+  },
+  {
+   "user_id": "u105",
+   "os": "android",
+   "paid": 100,
+   "free": 0
+  },
+  {
+   "user_id": "u109",
+   "os": "android",
+   "paid": 900,
+   "free": 0
+  },
+  {
+   "user_id": "u111",
+   "os": "android",
+   "paid": 1500,
+   "free": 0
+  },
+  {
+   "user_id": "u112",
+   "os": "android",
+   "paid": 2100,
+   "free": 40
+  },
+  {
+   "user_id": "u112",
+   "os": "ios",
+   "paid": 0,
+   "free": 0
+  },
+  {
+   "user_id": "u113",
+   "os": "android",
+   "paid": 100,
+   "free": 0
+  },
+  {
+   "user_id": "u115",
+   "os": "android",
+   "paid": 100,
+   "free": 0
+  },
+  {
+   "user_id": "u116",
+   "os": "android",
+   "paid": 0,
+   "free": 0
+  },
+  {
+   "user_id": "u117",
+   "os": "android",
+   "paid": 0,
+   "free": 0
+  }
+ ],
+ "events": [
+  {
+   "event_id": "ev-11",
+   "type": "payment_gift",
+   "title": "11월 결제 감사 선물",
+   "start": "2026-11-01T00:00:00",
+   "end": "2026-11-30T23:59:59"
+  },
+  {
+   "event_id": "ev-12",
+   "type": "lucky_donut",
+   "title": "럭키도넛",
+   "start": "2026-12-05T00:00:00",
+   "end": "2026-12-07T23:59:59"
+  }
+ ],
+ "error_logs": [
+  {
+   "log_id": "l-401",
+   "user_id": "u004",
+   "at": "2026-12-11T09:10:12",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "code_exception",
+   "signature": "NullPointerException@ClosetView.loadItems",
+   "module": "closet"
+  },
+  {
+   "log_id": "l-402",
+   "user_id": "u004",
+   "at": "2026-12-11T09:14:40",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "code_exception",
+   "signature": "NullPointerException@ClosetView.loadItems",
+   "module": "closet"
+  },
+  {
+   "log_id": "l-601",
+   "user_id": "u006",
+   "at": "2026-12-10T22:01:05",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "code_exception",
+   "signature": "NullPointerException@ClosetView.loadItems",
+   "module": "closet"
+  },
+  {
+   "log_id": "l-602",
+   "user_id": "u006",
+   "at": "2026-12-09T10:00:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "code_exception",
+   "signature": "IndexOutOfBounds@RoomRenderer.draw",
+   "module": "room"
+  },
+  {
+   "log_id": "l-1061",
+   "user_id": "u106",
+   "at": "2026-12-10T20:01:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "code_exception",
+   "signature": "IndexOutOfBounds@RoomRenderer.draw",
+   "module": "room"
+  },
+  {
+   "log_id": "l-1062",
+   "user_id": "u106",
+   "at": "2026-12-11T08:12:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "code_exception",
+   "signature": "IndexOutOfBounds@RoomRenderer.draw",
+   "module": "room"
+  },
+  {
+   "log_id": "l-1071",
+   "user_id": "u107",
+   "at": "2026-12-10T19:00:00",
+   "app_version": "3.0.4",
+   "os": "android",
+   "error_type": "code_exception",
+   "signature": "Timeout@PlanetSync.pull",
+   "module": "planet"
+  },
+  {
+   "log_id": "l-1072",
+   "user_id": "u107",
+   "at": "2026-12-11T07:30:00",
+   "app_version": "3.0.4",
+   "os": "android",
+   "error_type": "code_exception",
+   "signature": "Timeout@PlanetSync.pull",
+   "module": "planet"
+  },
+  {
+   "log_id": "l-1080",
+   "user_id": "u108",
+   "at": "2026-12-10T20:00:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "out_of_memory",
+   "signature": "OutOfMemory@AvatarAtlas.load",
+   "module": "avatar"
+  },
+  {
+   "log_id": "l-1081",
+   "user_id": "u108",
+   "at": "2026-12-10T21:00:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "out_of_memory",
+   "signature": "OutOfMemory@AvatarAtlas.load",
+   "module": "avatar"
+  },
+  {
+   "log_id": "l-1082",
+   "user_id": "u108",
+   "at": "2026-12-10T22:00:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "out_of_memory",
+   "signature": "OutOfMemory@AvatarAtlas.load",
+   "module": "avatar"
+  },
+  {
+   "log_id": "l-11000",
+   "user_id": "u110",
+   "at": "2026-12-07T13:41:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "network",
+   "signature": "SocketTimeout@NetClient.send",
+   "module": "network"
+  },
+  {
+   "log_id": "l-11001",
+   "user_id": "u110",
+   "at": "2026-12-10T03:05:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "network",
+   "signature": "SocketTimeout@NetClient.send",
+   "module": "network"
+  },
+  {
+   "log_id": "l-11002",
+   "user_id": "u110",
+   "at": "2026-12-07T00:29:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "network",
+   "signature": "SocketTimeout@NetClient.send",
+   "module": "network"
+  },
+  {
+   "log_id": "l-11003",
+   "user_id": "u110",
+   "at": "2026-12-06T11:30:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "network",
+   "signature": "SocketTimeout@NetClient.send",
+   "module": "network"
+  },
+  {
+   "log_id": "l-11004",
+   "user_id": "u110",
+   "at": "2026-12-08T14:40:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "network",
+   "signature": "SocketTimeout@NetClient.send",
+   "module": "network"
+  },
+  {
+   "log_id": "l-11005",
+   "user_id": "u110",
+   "at": "2026-12-06T00:18:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "network",
+   "signature": "SocketTimeout@NetClient.send",
+   "module": "network"
+  },
+  {
+   "log_id": "l-11006",
+   "user_id": "u110",
+   "at": "2026-12-10T19:13:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "network",
+   "signature": "SocketTimeout@NetClient.send",
+   "module": "network"
+  },
+  {
+   "log_id": "l-11007",
+   "user_id": "u110",
+   "at": "2026-12-10T21:38:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "network",
+   "signature": "SocketTimeout@NetClient.send",
+   "module": "network"
+  },
+  {
+   "log_id": "l-11008",
+   "user_id": "u110",
+   "at": "2026-12-10T17:17:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "network",
+   "signature": "SocketTimeout@NetClient.send",
+   "module": "network"
+  },
+  {
+   "log_id": "l-11009",
+   "user_id": "u110",
+   "at": "2026-12-08T19:52:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "network",
+   "signature": "SocketTimeout@NetClient.send",
+   "module": "network"
+  },
+  {
+   "log_id": "l-11010",
+   "user_id": "u110",
+   "at": "2026-12-07T09:01:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "network",
+   "signature": "SocketTimeout@NetClient.send",
+   "module": "network"
+  },
+  {
+   "log_id": "l-11011",
+   "user_id": "u110",
+   "at": "2026-12-08T15:32:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "network",
+   "signature": "SocketTimeout@NetClient.send",
+   "module": "network"
+  },
+  {
+   "log_id": "l-11012",
+   "user_id": "u110",
+   "at": "2026-12-10T12:39:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "network",
+   "signature": "SocketTimeout@NetClient.send",
+   "module": "network"
+  },
+  {
+   "log_id": "l-11013",
+   "user_id": "u110",
+   "at": "2026-12-08T18:31:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "network",
+   "signature": "SocketTimeout@NetClient.send",
+   "module": "network"
+  },
+  {
+   "log_id": "l-11014",
+   "user_id": "u110",
+   "at": "2026-12-09T09:38:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "network",
+   "signature": "SocketTimeout@NetClient.send",
+   "module": "network"
+  },
+  {
+   "log_id": "l-11015",
+   "user_id": "u110",
+   "at": "2026-12-09T09:11:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "network",
+   "signature": "SocketTimeout@NetClient.send",
+   "module": "network"
+  },
+  {
+   "log_id": "l-11016",
+   "user_id": "u110",
+   "at": "2026-12-07T18:17:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "network",
+   "signature": "SocketTimeout@NetClient.send",
+   "module": "network"
+  },
+  {
+   "log_id": "l-11017",
+   "user_id": "u110",
+   "at": "2026-12-05T12:58:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "network",
+   "signature": "SocketTimeout@NetClient.send",
+   "module": "network"
+  },
+  {
+   "log_id": "l-11018",
+   "user_id": "u110",
+   "at": "2026-12-10T19:04:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "network",
+   "signature": "SocketTimeout@NetClient.send",
+   "module": "network"
+  },
+  {
+   "log_id": "l-11019",
+   "user_id": "u110",
+   "at": "2026-12-08T13:07:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "network",
+   "signature": "SocketTimeout@NetClient.send",
+   "module": "network"
+  },
+  {
+   "log_id": "l-11020",
+   "user_id": "u110",
+   "at": "2026-12-07T09:37:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "network",
+   "signature": "SocketTimeout@NetClient.send",
+   "module": "network"
+  },
+  {
+   "log_id": "l-11021",
+   "user_id": "u110",
+   "at": "2026-12-06T11:34:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "network",
+   "signature": "SocketTimeout@NetClient.send",
+   "module": "network"
+  },
+  {
+   "log_id": "l-11022",
+   "user_id": "u110",
+   "at": "2026-12-07T16:38:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "network",
+   "signature": "SocketTimeout@NetClient.send",
+   "module": "network"
+  },
+  {
+   "log_id": "l-11023",
+   "user_id": "u110",
+   "at": "2026-12-07T12:31:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "network",
+   "signature": "SocketTimeout@NetClient.send",
+   "module": "network"
+  },
+  {
+   "log_id": "l-11024",
+   "user_id": "u110",
+   "at": "2026-12-10T14:06:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "network",
+   "signature": "SocketTimeout@NetClient.send",
+   "module": "network"
+  },
+  {
+   "log_id": "l-11025",
+   "user_id": "u110",
+   "at": "2026-12-08T02:08:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "network",
+   "signature": "SocketTimeout@NetClient.send",
+   "module": "network"
+  },
+  {
+   "log_id": "l-11026",
+   "user_id": "u110",
+   "at": "2026-12-07T18:13:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "network",
+   "signature": "SocketTimeout@NetClient.send",
+   "module": "network"
+  },
+  {
+   "log_id": "l-11027",
+   "user_id": "u110",
+   "at": "2026-12-08T00:49:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "network",
+   "signature": "SocketTimeout@NetClient.send",
+   "module": "network"
+  },
+  {
+   "log_id": "l-11028",
+   "user_id": "u110",
+   "at": "2026-12-08T10:48:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "network",
+   "signature": "SocketTimeout@NetClient.send",
+   "module": "network"
+  },
+  {
+   "log_id": "l-11029",
+   "user_id": "u110",
+   "at": "2026-12-08T14:12:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "network",
+   "signature": "SocketTimeout@NetClient.send",
+   "module": "network"
+  },
+  {
+   "log_id": "l-11030",
+   "user_id": "u110",
+   "at": "2026-12-05T07:50:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "network",
+   "signature": "SocketTimeout@NetClient.send",
+   "module": "network"
+  },
+  {
+   "log_id": "l-11031",
+   "user_id": "u110",
+   "at": "2026-12-08T06:16:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "network",
+   "signature": "SocketTimeout@NetClient.send",
+   "module": "network"
+  },
+  {
+   "log_id": "l-11090",
+   "user_id": "u110",
+   "at": "2026-12-11T09:40:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "code_exception",
+   "signature": "IllegalStateException@WardrobeSync.merge",
+   "module": "wardrobe"
+  },
+  {
+   "log_id": "l-11091",
+   "user_id": "u110",
+   "at": "2026-12-11T09:52:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "code_exception",
+   "signature": "IllegalStateException@WardrobeSync.merge",
+   "module": "wardrobe"
+  },
+  {
+   "log_id": "l-1141",
+   "user_id": "u114",
+   "at": "2026-12-11T08:00:00",
+   "app_version": "3.2.0",
+   "os": "android",
+   "error_type": "code_exception",
+   "signature": "IndexOutOfBounds@RoomRenderer.draw",
+   "module": "room"
+  }
+ ],
+ "issues": [
+  {
+   "issue_id": "ISS-21",
+   "title": "룸 화면 진입 시 크래시",
+   "signature": "IndexOutOfBounds@RoomRenderer.draw",
+   "module": "room",
+   "introduced_in": "3.1.0",
+   "fixed_in": null,
+   "status": "open"
+  },
+  {
+   "issue_id": "ISS-18",
+   "title": "행성 동기화 타임아웃",
+   "signature": "Timeout@PlanetSync.pull",
+   "module": "planet",
+   "introduced_in": "2.9.0",
+   "fixed_in": "3.0.5",
+   "status": "fixed"
+  }
+ ],
+ "releases": [
+  {
+   "version": "3.0.4",
+   "released_at": "2026-09-08"
+  },
+  {
+   "version": "3.0.5",
+   "released_at": "2026-09-29"
+  },
+  {
+   "version": "3.1.0",
+   "released_at": "2026-11-03"
+  },
+  {
+   "version": "3.2.0",
+   "released_at": "2026-12-02"
+  }
+ ]
+}

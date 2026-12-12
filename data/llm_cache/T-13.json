@@ -1,0 +1,41 @@
+{
+ "source": "claude_code",
+ "label": "INFO_ONLY",
+ "action": {
+  "type": "guide_environment",
+  "target_ids": []
+ },
+ "route": "counselor",
+ "evidence": [
+  {
+   "source": "user",
+   "id": "u108",
+   "why": "현재 OS는 android, 앱 버전은 3.2.0입니다. 루팅이나 에뮬레이터 사용 흔적은 없습니다."
+  },
+  {
+   "source": "logs",
+   "id": "l-1080",
+   "why": "2026-12-10 20:00에 out_of_memory 종료가 기록되었습니다. 시그니처는 OutOfMemory@AvatarAtlas.load이며 열린 이슈와 일치하지 않습니다."
+  },
+  {
+   "source": "logs",
+   "id": "l-1081",
+   "why": "2026-12-10 21:00에 같은 out_of_memory 종료가 반복되었습니다. 일치하는 열린 이슈나 수정된 이슈가 없습니다."
+  },
+  {
+   "source": "logs",
+   "id": "l-1082",
+   "why": "2026-12-10 22:00에 같은 out_of_memory 종료가 반복되었습니다. 일치하는 열린 이슈나 수정된 이슈가 없습니다."
+  },
+  {
+   "source": "issues",
+   "id": "ISS-21",
+   "why": "사용자 버전에 해당하는 열린 이슈입니다. 다만 시그니처(IndexOutOfBounds@RoomRenderer.draw)가 로그와 달라 해당하지 않습니다."
+  }
+ ],
+ "suspected_module": null,
+ "missing_info": [],
+ "reason": "기간 내 크래시 로그 3건은 모두 error_type이 out_of_memory입니다. facts상 열린 이슈나 수정된 이슈와 일치하는 것이 없습니다. 메모리 부족에 따른 종료는 기기 환경(메모리) 안내 대상이므로 INFO_ONLY(guide_environment)로 판정합니다. 기록으로 상황이 확인되므로 고객에게 추가 정보를 요청하지 않습니다.",
+ "customer_draft": "불편을 드려 죄송합니다. 확인해 보니 12월 10일 저녁에 기기 메모리가 부족해 앱이 종료된 기록이 있었습니다. 백그라운드에서 실행 중인 다른 앱을 종료하시고 기기 저장 공간을 확보하신 뒤 기기를 재시작해 주시기 바랍니다. 그 후에도 같은 증상이 계속되면 다시 문의해 주시면 자세히 살펴보겠습니다.",
+ "issue_draft": null
+}

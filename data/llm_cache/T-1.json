@@ -1,0 +1,38 @@
+{
+ "source": "claude_code",
+ "label": "POLICY_ACTION",
+ "action": {
+  "type": "regrant",
+  "target_ids": [
+   "GPA.1002"
+  ]
+ },
+ "route": "counselor",
+ "evidence": [
+  {
+   "source": "payments",
+   "id": "GPA.1002",
+   "why": "2026-12-10T14:05 구글플레이 결제 완료(5,500원, 도넛 100개), 환불 없음"
+  },
+  {
+   "source": "payments",
+   "id": "GPA.1001",
+   "why": "같은 날 14:02 결제 완료 건으로, 지급 기록 g-1과 연결되어 정상 지급됨"
+  },
+  {
+   "source": "grants",
+   "id": "g-1",
+   "why": "GPA.1001에 대한 유료 도넛 100개 지급 기록. GPA.1002에 대한 지급 기록은 없음"
+  },
+  {
+   "source": "balances",
+   "id": "u001:android",
+   "why": "유료 잔액 100개로 1건분만 반영됨(무료 20개는 럭키도넛 ev-12 지급분)"
+  }
+ ],
+ "suspected_module": null,
+ "missing_info": [],
+ "reason": "facts상 결제 완료 2건 중 GPA.1002가 미지급 주문(ungranted_orders)이고 앱스토어 확인 대기 주문은 없습니다. 결제 OS와 현재 OS가 모두 android로 일치합니다. 따라서 결제 후 미지급 건에 해당하여 GPA.1002의 도넛 100개를 재지급합니다.",
+ "customer_draft": "안녕하세요, 포켓미니 고객센터입니다. 확인해 보니 2026년 12월 10일 오후 2시 5분에 결제하신 도넛 100개(5,500원) 건이 정상 결제되었으나 지급되지 않은 것으로 확인되었습니다. 불편을 드려 진심으로 죄송합니다. 해당 도넛 100개를 재지급해 드릴 예정이며, 지급이 완료되면 도넛 통장에서 확인하실 수 있습니다.",
+ "issue_draft": null
+}

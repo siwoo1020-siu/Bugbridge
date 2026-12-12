@@ -1,0 +1,60 @@
+{
+  "users": [
+    {"user_id": "u001", "mini_code": "M-1001", "current_os": "android", "app_version": "3.2.0",
+     "os_history": [{"os": "android", "from": "2025-03-01", "to": null}],
+     "withdrawn_at": null, "device_flags": {"rooted": false, "emulator": false}},
+    {"user_id": "u002", "mini_code": "M-1002", "current_os": "ios", "app_version": "3.2.0",
+     "os_history": [{"os": "android", "from": "2025-06-01", "to": "2026-12-08"}, {"os": "ios", "from": "2026-12-09", "to": null}],
+     "withdrawn_at": null, "device_flags": {"rooted": false, "emulator": false}},
+    {"user_id": "u003", "mini_code": "M-1003", "current_os": "android", "app_version": "3.2.0",
+     "os_history": [{"os": "android", "from": "2024-11-02", "to": null}],
+     "withdrawn_at": null, "device_flags": {"rooted": false, "emulator": false}},
+    {"user_id": "u004", "mini_code": "M-1004", "current_os": "android", "app_version": "3.2.0",
+     "os_history": [{"os": "android", "from": "2025-01-15", "to": null}],
+     "withdrawn_at": null, "device_flags": {"rooted": false, "emulator": false}},
+    {"user_id": "u005", "mini_code": "M-1005", "current_os": "android", "app_version": "3.0.4",
+     "os_history": [{"os": "android", "from": "2025-08-20", "to": null}],
+     "withdrawn_at": null, "device_flags": {"rooted": false, "emulator": false}},
+    {"user_id": "u006", "mini_code": "M-1006", "current_os": "android", "app_version": "3.2.0",
+     "os_history": [{"os": "android", "from": "2025-02-10", "to": null}],
+     "withdrawn_at": null, "device_flags": {"rooted": false, "emulator": false}}
+  ],
+  "payments": [
+    {"order_id": "GPA.1001", "user_id": "u001", "store": "googleplay", "os": "android", "purchased_at": "2026-12-10T14:02:00", "amount_krw": 5500, "donut_qty": 100, "status": "completed", "refunded_at": null},
+    {"order_id": "GPA.1002", "user_id": "u001", "store": "googleplay", "os": "android", "purchased_at": "2026-12-10T14:05:00", "amount_krw": 5500, "donut_qty": 100, "status": "completed", "refunded_at": null},
+    {"order_id": "GPA.2001", "user_id": "u002", "store": "googleplay", "os": "android", "purchased_at": "2026-12-01T20:10:00", "amount_krw": 3300, "donut_qty": 50, "status": "completed", "refunded_at": null},
+    {"order_id": "GPA.3001", "user_id": "u003", "store": "googleplay", "os": "android", "purchased_at": "2026-11-20T19:00:00", "amount_krw": 11000, "donut_qty": 220, "status": "completed", "refunded_at": null}
+  ],
+  "donut_grants": [
+    {"grant_id": "g-1", "user_id": "u001", "order_id": "GPA.1001", "event_id": null, "source": "purchase", "os": "android", "qty": 100, "paid": true, "granted_at": "2026-12-10T14:02:30"},
+    {"grant_id": "g-2", "user_id": "u002", "order_id": "GPA.2001", "event_id": null, "source": "purchase", "os": "android", "qty": 50, "paid": true, "granted_at": "2026-12-01T20:10:20"},
+    {"grant_id": "g-3", "user_id": "u003", "order_id": "GPA.3001", "event_id": null, "source": "purchase", "os": "android", "qty": 220, "paid": true, "granted_at": "2026-11-20T19:00:15"},
+    {"grant_id": "g-4", "user_id": "u001", "order_id": null, "event_id": "ev-12", "source": "lucky_donut", "os": "android", "qty": 20, "paid": false, "granted_at": "2026-12-06T08:00:00"}
+  ],
+  "donut_balances": [
+    {"user_id": "u001", "os": "android", "paid": 100, "free": 20},
+    {"user_id": "u002", "os": "android", "paid": 50, "free": 0},
+    {"user_id": "u002", "os": "ios", "paid": 0, "free": 0},
+    {"user_id": "u003", "os": "android", "paid": 220, "free": 0}
+  ],
+  "events": [
+    {"event_id": "ev-11", "type": "payment_gift", "title": "11월 결제 감사 선물", "start": "2026-11-01T00:00:00", "end": "2026-11-30T23:59:59"},
+    {"event_id": "ev-12", "type": "lucky_donut", "title": "럭키도넛", "start": "2026-12-05T00:00:00", "end": "2026-12-07T23:59:59"}
+  ],
+  "error_logs": [
+    {"log_id": "l-401", "user_id": "u004", "at": "2026-12-11T09:10:12", "app_version": "3.2.0", "os": "android", "error_type": "code_exception", "signature": "NullPointerException@ClosetView.loadItems", "module": "closet"},
+    {"log_id": "l-402", "user_id": "u004", "at": "2026-12-11T09:14:40", "app_version": "3.2.0", "os": "android", "error_type": "code_exception", "signature": "NullPointerException@ClosetView.loadItems", "module": "closet"},
+    {"log_id": "l-601", "user_id": "u006", "at": "2026-12-10T22:01:05", "app_version": "3.2.0", "os": "android", "error_type": "code_exception", "signature": "NullPointerException@ClosetView.loadItems", "module": "closet"},
+    {"log_id": "l-602", "user_id": "u006", "at": "2026-12-09T10:00:00", "app_version": "3.2.0", "os": "android", "error_type": "code_exception", "signature": "IndexOutOfBounds@RoomRenderer.draw", "module": "room"}
+  ],
+  "issues": [
+    {"issue_id": "ISS-21", "title": "룸 화면 진입 시 크래시", "signature": "IndexOutOfBounds@RoomRenderer.draw", "module": "room", "introduced_in": "3.1.0", "fixed_in": null, "status": "open"},
+    {"issue_id": "ISS-18", "title": "행성 동기화 타임아웃", "signature": "Timeout@PlanetSync.pull", "module": "planet", "introduced_in": "2.9.0", "fixed_in": "3.0.5", "status": "fixed"}
+  ],
+  "releases": [
+    {"version": "3.0.4", "released_at": "2026-09-08"},
+    {"version": "3.0.5", "released_at": "2026-09-29"},
+    {"version": "3.1.0", "released_at": "2026-11-03"},
+    {"version": "3.2.0", "released_at": "2026-12-02"}
+  ]
+}

@@ -1,0 +1,36 @@
+{
+ "source": "claude_code",
+ "label": "INFO_ONLY",
+ "action": {
+  "type": "guide_update",
+  "target_ids": []
+ },
+ "route": "counselor",
+ "evidence": [
+  {
+   "source": "user",
+   "id": "u107",
+   "why": "현재 앱 버전 3.0.4, OS android"
+  },
+  {
+   "source": "logs",
+   "id": "l-1071",
+   "why": "2026-12-10 Timeout@PlanetSync.pull 코드 예외(planet 모듈), 수정된 이슈 ISS-18과 시그니처 일치"
+  },
+  {
+   "source": "logs",
+   "id": "l-1072",
+   "why": "2026-12-11 동일 시그니처 Timeout@PlanetSync.pull 반복 발생"
+  },
+  {
+   "source": "issues",
+   "id": "ISS-18",
+   "why": "행성 동기화 타임아웃 이슈, 3.0.5에서 수정 완료(status fixed). 사용자는 3.0.4로 미업데이트"
+  }
+ ],
+ "suspected_module": "planet",
+ "missing_info": [],
+ "reason": "문의 시점 전후 크래시 로그 2건(l-1071, l-1072)이 모두 Timeout@PlanetSync.pull로, 이미 3.0.5에서 수정된 ISS-18과 일치한다. 사용자 앱 버전이 3.0.4로 수정 버전 이전이므로 새 결함이나 열린 이슈가 아니라 업데이트 안내 대상이다. 열린 이슈 ISS-21은 사용자 버전에 해당하지 않는다.",
+ "customer_draft": "안녕하세요, 포켓미니 고객센터입니다. 행성 화면 진입 시 멈춤 현상으로 불편을 드려 죄송합니다. 확인 결과 고객님께서 겪으신 현상은 행성 동기화 과정의 알려진 문제로, 최신 버전(3.0.5 이상)에서 이미 수정되었습니다. 스토어에서 앱을 최신 버전으로 업데이트하신 뒤 다시 이용해 주시기 바랍니다. 업데이트 후에도 같은 현상이 계속되면 다시 문의해 주세요.",
+ "issue_draft": null
+}

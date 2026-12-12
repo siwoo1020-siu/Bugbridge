@@ -1,0 +1,38 @@
+{
+ "source": "claude_code",
+ "label": "POLICY_ACTION",
+ "action": {
+  "type": "regrant",
+  "target_ids": [
+   "GPA.6902"
+  ]
+ },
+ "route": "counselor",
+ "evidence": [
+  {
+   "source": "payments",
+   "id": "GPA.6902",
+   "why": "2026-12-08T13:02:00 구글플레이 결제 완료(5,500원, 도넛 100개), 환불 없음. facts.ungranted_orders에 포함된 유일한 미지급 주문"
+  },
+  {
+   "source": "grants",
+   "id": "g-1040",
+   "why": "같은 날 13:01 결제 GPA.6901은 정상 지급됨(100개)"
+  },
+  {
+   "source": "grants",
+   "id": "g-1041",
+   "why": "같은 날 13:05 결제 GPA.6903은 정상 지급됨(100개). 12월 8일 결제 3건 중 GPA.6902만 지급 기록 없음"
+  },
+  {
+   "source": "balances",
+   "id": "u109:android",
+   "why": "결제 OS와 현재 OS가 모두 android로 일치(os_mismatch=false). 다른 기기 문제가 아님"
+  }
+ ],
+ "suspected_module": null,
+ "missing_info": [],
+ "reason": "고객이 말한 12월 8일 결제는 3건(GPA.6901, GPA.6902, GPA.6903)이며 모두 completed 상태다. facts.ungranted_orders에 따르면 이 중 GPA.6902(도넛 100개)만 지급 기록이 없다. 앱스토어 확인 대기 주문은 없고(appstore_pending_orders=[]) 결제 OS와 현재 OS가 같으므로 결제 후 미지급으로 판단하여 GPA.6902를 재지급한다. 크래시 로그와 일치하는 이슈가 없어 개발팀 전달 대상은 아니다.",
+ "customer_draft": "안녕하세요, 포켓미니 고객센터입니다. 문의하신 내용을 확인해 보니 12월 8일에 결제하신 3건 가운데 13시 2분에 결제하신 도넛 100개(5,500원)가 지급되지 않은 것으로 확인되었습니다. 해당 주문의 도넛 100개를 재지급해 드리겠습니다. 지급이 완료되면 앱을 다시 실행하신 뒤 도넛 통장에서 확인하실 수 있습니다. 이용에 불편을 드려 죄송합니다.",
+ "issue_draft": null
+}
